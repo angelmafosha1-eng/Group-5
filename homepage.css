@@ -1,0 +1,11 @@
+body{
+    margin: 0;
+}
+.container{
+    display: flex;
+    height: 100vh;
+}
+#leftbox,#rightbox{
+    flex: 1;
+}
+
